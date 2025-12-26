@@ -1,0 +1,2 @@
+[console_scripts]
+cost-tracker = cost_tracker.cli:main
